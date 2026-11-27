@@ -1,53 +1,54 @@
 <h1>Hi 👋, I'm Divesh Jain</h1>
 
-<h3>QA Engineer | Developer turned Tester</h3>
+<h3>Quality Assurance Engineer | Manual & Automation Testing</h3>
 
-A common man with uncommon ideas, and an eye for uncommon bugs. 🐞
+A common man with uncommon ideas.
 
 ## 🧑‍💻 About Me
 
-- 🔍 I work in Quality Assurance, helping teams ship reliable software
-- 🔄 My developer background helps me understand code and trace where things break
-- 🌱 Currently sharpening my **test automation** skills with **Python**
-- 🔗 A sneak peek into my life is available [here](https://64808c7b41d21.site123.me/)
+QA Engineer testing **AI-driven communication platforms**, with a focus on UI and API automation, performance, security and backend data integrity. I combine a development foundation with a tester's mindset to find risks before users do.
+
+- 🏢 **Jr. QA Engineer** at **Agami Tech Pvt. Ltd.** (2025 – Present)
+- 🤖 Testing **Intalk.io** voice bots, voice streaming, voice analytics and IVR workflows
+- 🐞 Managed the defect lifecycle for **2,100+ issues** in Jira
 - 📫 Reach me at [diveshjain745@gmail.com](mailto:diveshjain745@gmail.com)
 
-## ✅ What I Do
+## 🚀 Areas of Expertise
 
-- Test planning and test case design
-- Functional, regression and smoke testing
-- Bug reporting, tracking and verification
-- Test automation
+| Area | What I Deliver | Tools |
+|---|---|---|
+| **UI Automation** | Automated validation of key workflows, reducing manual regression effort | Playwright, Codegen |
+| **API Automation** | Payload, authentication and status code validation for stronger regression coverage | Postman, Newman |
+| **Performance Testing** | Load and stress testing with detailed reports to guide optimisation | JMeter |
+| **Security Testing** | Vulnerability assessment, penetration testing and security posture monitoring | OWASP ZAP, UpGuard |
+| **Data Validation** | Backend integrity checks across workflows | SQL, PostgreSQL |
+
+**Also experienced in:** Functional · Regression · Exploratory · Smoke & Sanity · Usability · Reliability · Web · Mobile (Android & iOS)
 
 ## 🧰 QA Toolkit
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Git Bash](https://img.shields.io/badge/Git_Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge)
-
-<!-- Move the tools you actually use above this comment
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
-![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=for-the-badge&logo=cypress&logoColor=black)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white)
+![Codegen](https://img.shields.io/badge/Codegen-45BA4B?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Newman](https://img.shields.io/badge/Newman-E05320?style=for-the-badge)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
--->
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge)
+![UpGuard](https://img.shields.io/badge/UpGuard-5B3DF5?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-## 💻 Development Background
+## 💻 Development Foundation
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+
+## 🎓 Education
+
+- **Master of Computer Application**, Sarvajanik University (2023 – 2025) · CGPA 9.07
+- **B.Sc. Computer Science**, R.D. & S.H. National College, Mumbai University (2020 – 2023) · CGPA 9.01
 
 ## 🤝 Connect With Me
 
